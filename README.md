@@ -1,6 +1,6 @@
 # Recap Studio sources
 
-Source plugins that get chapters from sites, for [Recap Studio](https://github.com/iEatNoodlez/RecapStudio). They're kept here, apart from [Recap Studio's own plugin list](https://github.com/iEatNoodlez/RecapStudio-Plugins), on purpose: that list never holds scrapers, and Recap Studio comes with none.
+Source plugins that get chapters from sites, for [Recap Studio](https://github.com/shivamshukla13jun/manga-recap-studio). They're kept here, apart from [Recap Studio's own plugin list](https://github.com/shivamshukla13jun/maga-recap-plugins), on purpose: that list never holds scrapers, and Recap Studio comes with none.
 
 **You choose what to use.** Nothing here is installed until you pick it, and these sites' content belongs to its owners. Using a source in line with a site's terms and your local law is your responsibility.
 
@@ -95,7 +95,7 @@ Use Recap Studio's own Python (`<Recap Studio>\.venv\Scripts\python.exe` from so
 
 **With an AI agent:** [skills/make-a-source/SKILL.md](skills/make-a-source/SKILL.md) is a skill for Claude Code and other agents. It walks them through adding a site or fixing one, the way this repository does it: telling which engine a site is built on, writing its entry or plugin, building and checking. It also covers what never goes in, such as getting around Cloudflare or locked chapters. Point your agent at it, or copy the folder into your agent's skills (`.claude/skills/` for Claude Code).
 
-How plugins are written (what each function gets and gives) is in Recap Studio's docs: [Getting chapters from sites](https://github.com/iEatNoodlez/RecapStudio/blob/main/docs/sources.md#writing-a-plugin). Many sites' layouts were worked out from [HaruNeko](https://github.com/manga-download/haruneko)'s connectors (public domain).
+How plugins are written (what each function gets and gives) is in Recap Studio's docs: [Getting chapters from sites](https://github.com/shivamshukla13jun/manga-recap-studio/blob/main/studio-app/docs/sources.md#writing-a-plugin). Many sites' layouts were worked out from [HaruNeko](https://github.com/manga-download/haruneko)'s connectors (public domain).
 
 ## License
 

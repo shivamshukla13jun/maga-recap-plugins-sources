@@ -13,7 +13,7 @@ Work in a clone of this repository (RecapStudio-Sources). The result is a change
 
 These are fixed. Keep to them even when a site makes them inconvenient.
 
-- **Scrapers live here only.** Never add one to Recap Studio itself or to RecapStudio-Plugins (the official plugin list, which holds no scrapers).
+- **Scrapers live here only.** Never add one to Recap Studio itself or to maga-recap-plugins (the official plugin list, which holds no scrapers).
 - **Don't get around a site's protections.** That rules out FlareSolverr, cloudscraper, headless or hidden browsers, CAPTCHA solvers, faked TLS fingerprints, logins, paywalls, coin-locked chapters and unscrambling scrambled pictures. A site behind Cloudflare's browser check still gets a normal plugin. Recap Studio sees the check itself and lets the member pass it in a window (its Site check plugin). After that, the plugin's `requests` calls carry the member's pass. So:
   - make every page request with `requests` (a `Session` is fine), never `urllib`. The app hooks `requests` to detect the check and add the pass; a `urllib` request gets neither.
   - don't swallow a Cloudflare answer and return empty results. Raise an error or let it through, so the member is told.
@@ -24,7 +24,7 @@ These are fixed. Keep to them even when a site makes them inconvenient.
 
 ## What a plugin is
 
-One Python file, run by Recap Studio's own Python 3.12, each plugin in a process of its own. The full reference is [Writing a plugin](https://github.com/iEatNoodlez/RecapStudio/blob/main/docs/sources.md#writing-a-plugin), with a complete example in [plugin-example.py](https://github.com/iEatNoodlez/RecapStudio/blob/main/docs/plugin-example.py). In short:
+One Python file, run by Recap Studio's own Python 3.12, each plugin in a process of its own. The full reference is [Writing a plugin](https://github.com/shivamshukla13jun/manga-recap-studio/blob/main/studio-app/docs/sources.md#writing-a-plugin), with a complete example in [plugin-example.py](https://github.com/shivamshukla13jun/manga-recap-studio/blob/main/studio-app/docs/plugin-example.py). In short:
 
 The **settings** are plain values at the top, which the app reads without running the file:
 
